@@ -1,0 +1,10 @@
+name: MonsterArmy
+version: 1.0
+main: de.deinname.monsterarmy.Main
+api-version: 1.21
+depend: [Timer]
+commands:
+  monsterarmy:
+    description: Admin commands for MonsterArmy
+  wave:
+    description: Opens the wave configuration GUI
